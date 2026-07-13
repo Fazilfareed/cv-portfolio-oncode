@@ -66,7 +66,7 @@ with the person's profile image.
 You can use JPG, PNG, WebP, or SVG. After replacing it, update this property:
 
 ```javascript
-profileImage: "assets/your-photo.jpg"
+profileImage: "assets/your-photo.jpg";
 ```
 
 Place the person's resume at:
@@ -75,30 +75,12 @@ Place the person's resume at:
 assets/resume.pdf
 ```
 
-## Run Locally
+## License & Copyright
 
-You can open `index.html` directly in a browser.
+© 2026 Mohomad Fazil. All Rights Reserved.
 
-For a local development server, use the VS Code Live Server extension.
+This project was designed and developed by Mohomad Fazil.
 
-## GitHub Pages Deployment
+You are welcome to use this template for personal portfolio websites. Redistribution, resale, or claiming this work as your own without proper permission or attribution is not permitted.
 
-1. Create a GitHub repository.
-2. Upload all files.
-3. Open the repository settings.
-4. Go to **Pages**.
-5. Select **Deploy from a branch**.
-6. Choose the `main` branch and `/root`.
-7. Save.
-
-Your site will be available at:
-
-```text
-https://your-username.github.io/repository-name/
-```
-
-## Notes
-
-- The Font Awesome icons and Google Font require internet access.
-- Replace the sample GitHub and LinkedIn URLs before deployment.
-- Replace `assets/resume.pdf` with the actual resume.
+For inquiries or collaboration, please contact the author.

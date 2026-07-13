@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Reusable single-page CV and portfolio website template"
+    />
+
+    <title>Portfolio</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo" id="logo-name">Portfolio</a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- home page section -->
+      <section class="hero section" id="home">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <p class="hero-label">Hello, I am</p>
+            <h1 id="hero-name">Your Name</h1>
+            <h2 id="hero-profession">Your Profession</h2>
+            <p class="hero-description" id="hero-description">
+              Add a short professional introduction here.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a
+                href="assets/resume.pdf"
+                class="btn btn-outline"
+                id="resume-button"
+                download
+              >
+                <i class="fa-solid fa-download"></i>
+                Download Resume
+              </a>
+            </div>
+
+            <div class="social-links" id="hero-social-links"></div>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <div class="profile-image-container">
+              <img
+                src="assets/profile-placeholder.svg"
+                alt="Profile"
+                id="profile-image"
+                class="profile-image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- about me section -->
+      <section class="section section-light" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <span>Introduction</span>
+            <h2>About Me</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p id="about-description"></p>
+            </div>
+
+            <div class="about-details" id="about-details"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education section -->
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-heading">
+            <span>Academic Background</span>
+            <h2>Education</h2>
+          </div>
+
+          <div class="timeline" id="education-list"></div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section section-light" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <span>What I Know</span>
+            <h2>Skills</h2>
+          </div>
+
+          <div class="skills-container" id="skills-list"></div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-heading">
+            <span>Professional Journey</span>
+            <h2>Experience</h2>
+          </div>
+
+          <div class="card-grid" id="experience-list"></div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section section-light" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <span>Recent Work</span>
+            <h2>Projects</h2>
+          </div>
+
+          <div class="project-grid" id="projects-list"></div>
+        </div>
+      </section>
+
+      <!-- contact me -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <span>Get in Touch</span>
+            <h2>Contact Information</h2>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-intro">
+              <h3>Let us work together</h3>
+              <p id="contact-message">
+                Feel free to contact me for opportunities, collaborations, or
+                project discussions.
+              </p>
+            </div>
+
+            <div class="contact-list" id="contact-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>
+          © <span id="current-year"></span>
+          <span id="footer-name">Your Name</span>. All rights reserved.
+        </p>
+
+        <div
+          class="social-links footer-social-links"
+          id="footer-social-links"
+        ></div>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/profile-data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="60" fill="#E2E8F0"/>
+  <circle cx="400" cy="295" r="145" fill="#94A3B8"/>
+  <path d="M145 750C160 580 263 490 400 490C537 490 640 580 655 750H145Z" fill="#94A3B8"/>
+  <text x="400" y="760" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#475569">
+    Replace with profile photo
+  </text>
+</svg>
